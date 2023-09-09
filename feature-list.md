@@ -22,3 +22,4 @@ Tablr, an OpenTable clone, is a restaurant-reservation service application provi
 * Users can view an aggregated average of all users ratings
 ### 7. Favorites
 * Logged in users can save a restaurant to their favorites list
+### 8. Production README
