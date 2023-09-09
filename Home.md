@@ -4,7 +4,7 @@ Welcome to the Tablr wiki!
 
 ***
 Tablr Live
-* Feature List
+* [Feature List](https://github.com/danielhlee4/FullStack-Tablr/wiki/feature-list)
 * Schema
 * Sample State
 * Frontend Routes and Components
