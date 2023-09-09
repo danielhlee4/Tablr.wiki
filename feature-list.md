@@ -1,7 +1,7 @@
 # Feature List
 
 ***
-Tablr, an OpenTable clone, is a restaurant-reservation service application providing a real-time reservation system for both diners and restaurants.
+Tablr, an OpenTable clone, is a restaurant-reservation service application providing a real-time reservation system for diners.
 ### 1. Hosting
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
