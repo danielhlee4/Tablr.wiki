@@ -54,11 +54,11 @@
 | **column name**  | **data type** | **details**                    |
 |------------------|---------------|--------------------------------|
 | `id`             | bigint        | not null, primary key          |
-| `overall`        | integer       | not null                       |
-| `food`           | integer       | not null                       |
-| `service`        | integer       | not null                       |
-| `ambiance`       | integer       | not null                       |
-| `value`          | integer       | not null                       |
+| `overall_rating` | integer       | not null                       |
+| `food_rating`    | integer       | not null                       |
+| `service_rating` | integer       | not null                       |
+| `ambiance_rating`| integer       | not null                       |
+| `value_rating`   | integer       | not null                       |
 | `body`           | text          |                                |
 | `reservation_id` | integer       | not null, indexed, foreign key |
 | `created_at`     | datetime      | not null                       |
