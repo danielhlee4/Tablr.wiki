@@ -8,7 +8,6 @@
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
 | `email`           | string        | not null, indexed, unique |
-| `phone_number`    | string        | not null, indexed, unique |
 | `display_name`    | string        |                           |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
