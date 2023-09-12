@@ -41,7 +41,7 @@
 |------------------|---------------|--------------------------------|
 | `id`             | bigint        | not null, primary key          |
 | `user_id`        | integer       | not null                       |
-| `restaurant_id   | integer       | not null                       |
+| `restaurant_id`  | integer       | not null                       |
 | `party_size`     | integer       | not null                       |
 | `date`           | date          | not null                       |
 | `time`           | time          |                                |
