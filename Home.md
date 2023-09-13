@@ -6,6 +6,6 @@ Welcome to the Tablr wiki!
 Tablr Live
 * [Feature List](https://github.com/danielhlee4/FullStack-Tablr/wiki/feature-list)
 * [Schema](https://github.com/danielhlee4/FullStack-Tablr/wiki/schema)
-* Sample State
+* [Sample State](https://github.com/danielhlee4/FullStack-Tablr/wiki/sample-state)
 * Frontend Routes and Components
 * Backend Routes
