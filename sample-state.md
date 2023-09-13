@@ -14,8 +14,8 @@
   　2: {
      id: 2,
      name: "Per Se",
-     image_url: "image.com",
-     website_url: "perse.com",
+     image_url: "https://picsum.photos/200/300",
+     website_url: "https://www.thomaskeller.com/perseny",
      phone: "212-555-5555",
      description: "Per Se offers two prix fixe tasting menus a Tasting of Vegetables or the Chef’s Tasting Menu, which changes daily.",
      cuisine: "American",
