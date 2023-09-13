@@ -8,4 +8,4 @@ Tablr Live
 * [Schema](https://github.com/danielhlee4/FullStack-Tablr/wiki/schema)
 * [Sample State](https://github.com/danielhlee4/FullStack-Tablr/wiki/sample-state)
 * Frontend Routes and Components
-* Backend Routes
+* [Backend Routes](https://github.com/danielhlee4/FullStack-Tablr/wiki/backend-routes)
