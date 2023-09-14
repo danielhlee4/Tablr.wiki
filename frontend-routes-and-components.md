@@ -16,3 +16,5 @@
     * `ReviewsForm`
 + `/users/reservations/:reservationId`
   * `ReservationsIndexItem`
++ `/users/reservations/:reservationId/edit`
+  * `ReservationsForm`
