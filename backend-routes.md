@@ -5,6 +5,7 @@
 ### `users`
 * `GET /api/users`-returns the user information
 * `POST /api/users`-sign up
+* `GET /api/users/:userId`-returns a user page displaying reservation information
 ### `session`
 * `GET /api/session`-restore session
 * `POST /api/session`-log in
