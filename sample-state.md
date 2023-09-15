@@ -7,7 +7,6 @@
      firstName: "Calvin",
      lastName: "Watterson",
      email: "spaceman@spiff.com",
-     displayName: "foodie42"
     },
   },
   restaurants: {
