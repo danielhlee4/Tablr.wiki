@@ -6,7 +6,7 @@
      id: 4,
      firstName: "Calvin",
      lastName: "Watterson",
-     email: "spaceman@spiff.com",
+     email: "spaceman@spiff.com"
     },
   },
   restaurants: {
