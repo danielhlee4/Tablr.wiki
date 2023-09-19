@@ -13,15 +13,14 @@
   　2: {
      id: 2,
      name: "Per Se",
-     imageUrl: "https://picsum.photos/200/300",
      websiteUrl: "https://www.thomaskeller.com/perseny",
      phone: "212-555-5555",
      description: "Per Se offers two prix fixe tasting menus a Tasting of Vegetables or the Chef’s Tasting Menu, which changes daily.",
      cuisine: "American",
-     expense: 4,
+     expense: "$$$$",
      address: "59 Columbus Circle",
      neighborhood: "Hell's Kitchen",
-     priceRange: 4
+     priceRange: "$50 and over"
     }
   },
   reservations: {
