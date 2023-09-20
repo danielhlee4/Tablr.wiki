@@ -30,7 +30,7 @@
 | `expense`         | string        | not null, indexed         |
 | `address`         | string        | not null                  |
 | `neighborhood`    | string        | not null, indexed         |
-| `price_range`     | string        | not null, indexed         |
+| `price_range`     | string        | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
