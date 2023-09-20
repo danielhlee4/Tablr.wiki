@@ -24,7 +24,7 @@
 | `id`              | bigint        | not null, primary key     |
 | `name`            | string        | not null, indexed         |
 | `website_url`     | string        |                           |
-| `phone`           | string        | not null, unique          |
+| `phone`           | string        | not null                  |
 | `description`     | text          | not null                  |
 | `cuisine`         | string        | not null, indexed         |
 | `expense`         | string        | not null, indexed         |
