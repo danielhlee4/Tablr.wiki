@@ -23,14 +23,14 @@
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `name`            | string        | not null, indexed         |
-| `website_url`     | string        |                           |
-| `phone`           | string        | not null                  |
 | `description`     | text          | not null                  |
 | `cuisine`         | string        | not null, indexed         |
 | `expense`         | string        | not null, indexed         |
-| `address`         | string        | not null                  |
-| `neighborhood`    | string        | not null, indexed         |
 | `price_range`     | string        | not null                  |
+| `neighborhood`    | string        | not null, indexed         |
+| `address`         | string        | not null                  |
+| `phone`           | string        | not null                  |
+| `website_url`     | string        |                           |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
