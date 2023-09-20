@@ -2,7 +2,7 @@
 {
  entities: {
   users: {
-  　 4: {
+  　4: {
      id: 4,
      firstName: "Calvin",
      lastName: "Watterson",
