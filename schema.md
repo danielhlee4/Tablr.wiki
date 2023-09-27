@@ -31,6 +31,8 @@
 | `address`         | string        | not null                  |
 | `phone`           | string        | not null                  |
 | `website_url`     | string        |                           |
+| `lat`             | float         | not null                  |
+| `long`            | float         | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 * index on `name`
