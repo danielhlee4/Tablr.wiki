@@ -39,6 +39,7 @@
 * index on `cuisine`
 * index on `expense`
 * index on `neighborhood`
+* `has_many :reservations`
 
 ## `reservations`
 
@@ -53,6 +54,10 @@
 | `occasion`       | string        |                                |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
+* index on `confirmed_guest`
+* index on `restaurant_id`
+* `belongs_to :confirmed_guest`
+* `belongs_to :restaurant`
 
 ## `reviews`
 
