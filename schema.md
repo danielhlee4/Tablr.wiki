@@ -46,8 +46,8 @@
 | **column name**  | **data type** | **details**                    |
 |------------------|---------------|--------------------------------|
 | `id`             | bigint        | not null, primary key          |
-| `user_id`        | integer       | not null, indexed, foreign key |
-| `restaurant_id`  | integer       | not null, indexed, foreign key |
+| `user_id`        | bigint        | not null, indexed, foreign key |
+| `restaurant_id`  | bigint        | not null, indexed, foreign key |
 | `party_size`     | integer       | not null                       |
 | `date`           | date          | not null                       |
 | `time`           | time          | not null                       |
