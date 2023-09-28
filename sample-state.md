@@ -26,7 +26,7 @@
   reservations: {
   　9: {
      id: 9,
-     confirmedGuest: 4,
+     userId: 4,
      restaurantId: 2,
      partySize: 4,
      date: "11/11/2023",
