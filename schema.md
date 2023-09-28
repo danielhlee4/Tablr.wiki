@@ -46,7 +46,7 @@
 | **column name**  | **data type** | **details**                    |
 |------------------|---------------|--------------------------------|
 | `id`             | bigint        | not null, primary key          |
-| `confirmed_guest`| integer       | not null, indexed, foreign key |
+| `user_id`        | integer       | not null, indexed, foreign key |
 | `restaurant_id`  | integer       | not null, indexed, foreign key |
 | `party_size`     | integer       | not null                       |
 | `date`           | date          | not null                       |
@@ -54,9 +54,9 @@
 | `occasion`       | string        |                                |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
-* index on `confirmed_guest`
+* index on `user_id`
 * index on `restaurant_id`
-* `belongs_to :confirmed_guest`
+* `belongs_to :user`
 * `belongs_to :restaurant`
 
 ## `reviews`
