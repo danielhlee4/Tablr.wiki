@@ -20,7 +20,9 @@
      expense: "$$$$",
      address: "59 Columbus Circle",
      neighborhood: "Hell's Kitchen",
-     priceRange: "$50 and over"
+     priceRange: "$50 and over",
+     lat: 40.74866805446629,
+     long: -73.98566440353399
     }
   },
   reservations: {
